@@ -1,0 +1,156 @@
+# MandiSense – Agricultural Market Price Analysis and Forecasting
+
+## 1. Project Overview
+
+MandiSense is a data analytics and forecasting project focused on analysing agricultural market prices in Maharashtra. The project studies three major crops: Onion, Soybean, and Wheat.
+
+It uses Python, PostgreSQL, SQL, and Power BI to analyse historical price trends, compare mandi prices, identify price fluctuations, study seasonal patterns, and evaluate forecasting performance.
+
+## 2. Project Objectives
+
+- Analyse historical agricultural market prices.
+- Identify monthly crop price trends.
+- Compare prices across different mandis.
+- Analyse price volatility.
+- Identify seasonal price patterns.
+- Explore historical price forecasting.
+- Present insights through interactive dashboards.
+
+## 3. Dataset Description
+
+The project uses a combined processed dataset containing 170,563 records.
+
+| Crop | Number of Records |
+|---|---:|
+| Onion | 47,278 |
+| Soybean | 62,996 |
+| Wheat | 60,289 |
+| **Total** | **170,563** |
+
+The dataset contains the following attributes:
+
+- State
+- District
+- Market
+- Commodity
+- Variety
+- Grade
+- Arrival_Date
+- Min_Price
+- Max_Price
+- Modal_Price
+- Commodity_Code
+- Crop
+
+## 4. Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- PostgreSQL
+- pgAdmin 4
+- SQL
+- Microsoft Power BI
+
+## 5. Project Implementation
+
+### Phase 1: Python Data Analysis
+
+Python was used for data cleaning, preprocessing, exploratory data analysis, and forecasting.
+
+Major activities included:
+- Loading and inspecting datasets.
+- Handling missing values and duplicate records.
+- Identifying price outliers.
+- Analysing crop-wise price trends.
+- Performing monthly aggregation.
+- Implementing historical price forecasting.
+- Evaluating forecasting performance using MAE, RMSE, and MAPE.
+
+### Phase 2: SQL Analysis using PostgreSQL
+
+A PostgreSQL database named `mandisense_db` was created, containing the `mandi_prices` table with 170,563 records.
+
+Four major SQL analyses were performed:
+
+1. **Monthly Crop Price Trends:** Analysed average, minimum, and maximum modal prices across months for each crop.
+
+2. **Mandi-wise Price Comparison:** Compared agricultural prices across different districts and mandis.
+
+3. **Price Volatility Analysis:** Used standard deviation and volatility percentage to identify price fluctuations across markets.
+
+4. **Seasonal Price Analysis:** Calculated monthly seasonal indices to identify variations in crop prices throughout the year.
+
+The SQL analysis results were exported into four CSV files:
+
+- monthly_price_analysis.csv
+- mandi_comparison.csv
+- price_volatility.csv
+- seasonal_price_analysis.csv
+
+### Phase 3: Power BI Dashboard
+
+Power BI was used to create interactive dashboards for visualising agricultural market trends and forecasting results.
+
+The dashboard includes:
+- Crop price analysis.
+- Monthly price trends.
+- Market comparisons.
+- Forecast versus actual price analysis.
+- Model performance comparison.
+
+## 6. Data Quality Validation
+
+The imported PostgreSQL dataset was validated using SQL queries.
+
+| Validation | Result |
+|---|---:|
+| Total Records | 170,563 |
+| Missing Crop Values | 0 |
+| Missing Market Values | 0 |
+| Missing Modal Prices | 0 |
+| Invalid Prices (zero or negative) | 0 |
+| Exact Duplicate Records | 0 |
+
+## 7. Project Structure
+
+```text
+MandiSense/
+│
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   └── final/
+│
+├── sql/
+│
+├── outputs/
+│
+├── MandiSense_Data_Analysis.ipynb
+│
+└── README.md
+```
+
+## 8. Key Learning Outcomes
+
+- Practical experience in data cleaning and preprocessing.
+- Working with large datasets using Python.
+- Writing SQL queries for analytical problem-solving.
+- Understanding agricultural market price fluctuations.
+- Applying forecasting techniques.
+- Developing interactive dashboards using Power BI.
+- Integrating Python, SQL, and Power BI into one analytics project.
+
+## 9. Future Scope
+
+- Expand the analysis to additional states and agricultural commodities.
+- Automate data collection and database updates.
+- Explore additional forecasting models.
+- Develop more detailed market-level insights.
+- Implement automated dashboard refreshes.
+
+---
+
+**Project Name:** MandiSense – Agricultural Market Price Analysis and Forecasting

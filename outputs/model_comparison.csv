@@ -1,0 +1,4 @@
+Crop,MAE_Seasonal,RMSE_Seasonal,MAPE (%)_Seasonal,MAE_HoltWinters,RMSE_HoltWinters,MAPE (%)_HoltWinters
+Onion,1276.94,1558.95,98.95,1396.78,1703.76,111.75
+Soybean,278.42,306.8,6.79,416.84,500.09,9.85
+Wheat,134.71,176.83,5.07,123.86,160.81,4.74

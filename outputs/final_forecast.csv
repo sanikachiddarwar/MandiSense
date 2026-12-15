@@ -1,0 +1,37 @@
+Month,Crop,Median_Price,Predicted_Price,Selected_Model
+2025-01-01,Onion,2100.0,1500.0,Seasonal Naive
+2025-02-01,Onion,2150.0,1200.0,Seasonal Naive
+2025-03-01,Onion,1500.0,1350.0,Seasonal Naive
+2025-04-01,Onion,1100.0,1207.5,Seasonal Naive
+2025-05-01,Onion,1006.675,1450.0,Seasonal Naive
+2025-06-01,Onion,1327.5,2300.0,Seasonal Naive
+2025-07-01,Onion,1300.0,2650.0,Seasonal Naive
+2025-08-01,Onion,1300.0,3000.0,Seasonal Naive
+2025-09-01,Onion,1100.0,3850.0,Seasonal Naive
+2025-10-01,Onion,1100.0,3600.0,Seasonal Naive
+2025-11-01,Onion,1400.0,4000.0,Seasonal Naive
+2025-12-01,Onion,1500.0,2700.0,Seasonal Naive
+2025-01-01,Soybean,4000.0,4500.0,Seasonal Naive
+2025-02-01,Soybean,3900.0,4325.0,Seasonal Naive
+2025-03-01,Soybean,3850.0,4290.0,Seasonal Naive
+2025-04-01,Soybean,4200.0,4388.0,Seasonal Naive
+2025-05-01,Soybean,4135.0,4375.0,Seasonal Naive
+2025-06-01,Soybean,4125.0,4330.0,Seasonal Naive
+2025-07-01,Soybean,4190.0,4300.0,Seasonal Naive
+2025-08-01,Soybean,4500.0,4185.0,Seasonal Naive
+2025-09-01,Soybean,4186.0,4410.0,Seasonal Naive
+2025-10-01,Soybean,3950.0,4150.0,Seasonal Naive
+2025-11-01,Soybean,4165.0,4071.0,Seasonal Naive
+2025-12-01,Soybean,4400.0,4000.0,Seasonal Naive
+2025-01-01,Wheat,2900.0,2779.028482993978,Holt-Winters
+2025-02-01,Wheat,2811.0,2643.280772850222,Holt-Winters
+2025-03-01,Wheat,2612.0,2501.5320320290466,Holt-Winters
+2025-04-01,Wheat,2600.0,2551.5338005358003,Holt-Winters
+2025-05-01,Wheat,2560.0,2521.5260376456545,Holt-Winters
+2025-06-01,Wheat,2530.0,2532.0215662006303,Holt-Winters
+2025-07-01,Wheat,2540.0,2555.023267413081,Holt-Winters
+2025-08-01,Wheat,2611.0,2667.0249058643685,Holt-Winters
+2025-09-01,Wheat,2600.0,2701.531620906682,Holt-Winters
+2025-10-01,Wheat,2544.0,2741.5387193273027,Holt-Winters
+2025-11-01,Wheat,2550.0,2892.041516116482,Holt-Winters
+2025-12-01,Wheat,2551.0,2837.0470310891246,Holt-Winters

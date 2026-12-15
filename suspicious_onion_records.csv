@@ -1,0 +1,10 @@
+State,District,Market,Commodity,Variety,Grade,Arrival_Date,Min_Price,Max_Price,Modal_Price,Commodity_Code,Crop
+Maharashtra,Pune,Junnar (Alephata),Onion,Other,FAQ,2023-02-23,25000.0,105000.0,75000.0,23,Onion
+Maharashtra,Akola,Akola,Onion,Other,FAQ,2023-07-21,10000.0,16000.0,15000.0,23,Onion
+Maharashtra,Kolhapur,Kolhapur,Onion,Other,FAQ,2023-08-04,6000.0,18000.0,13000.0,23,Onion
+Maharashtra,Thane,Kalyan,Onion,1st Sort,FAQ,2023-12-07,45000.0,55000.0,50000.0,23,Onion
+Maharashtra,Thane,Kalyan,Onion,1st Sort,FAQ,2024-03-01,20000.0,22000.0,21000.0,23,Onion
+Maharashtra,Pune,Pune,Onion,Local,Local,2025-07-14,5000.0,17000.0,11000.0,23,Onion
+Maharashtra,Pune,Junnar (Alephata),Onion,Other,Local,2025-08-19,10000.0,55000.0,25000.0,23,Onion
+Maharashtra,Thane,Kalyan,Onion,1st Sort,Local,2025-09-29,10000.0,12000.0,11000.0,23,Onion
+Maharashtra,Thane,Kalyan,Onion,1st Sort,FAQ,2025-09-30,11000.0,13000.0,12000.0,23,Onion
